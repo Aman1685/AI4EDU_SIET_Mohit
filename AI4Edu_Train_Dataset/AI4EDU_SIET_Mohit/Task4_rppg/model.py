@@ -2,7 +2,6 @@
 
 import torch
 import torch.nn as nn
-
 class MLP_PyTorch(nn.Module):
     """
     Simple fully connected MLP for classification.
